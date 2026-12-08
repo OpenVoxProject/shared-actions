@@ -451,7 +451,7 @@ jobs:
           cat "${HOSTS_YAML}"
 
       - name: Install Ruby and Run Bundler for Acceptance Tests
-        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
+        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
         with:
           ruby-version: ${{ env.RUBY_VERSION }}
           working-directory: ${{ env.ACCEPTANCE_WORKING_DIR }}
@@ -561,7 +561,7 @@ jobs:
           /opt/puppetlabs/bin/puppet --version
 
       - name: Install Ruby and Run Bundler for Acceptance Tests
-        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
+        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
         with:
           ruby-version: ${{ env.RUBY_VERSION }}
           working-directory: ${{ env.ACCEPTANCE_WORKING_DIR }}
@@ -660,7 +660,7 @@ jobs:
           & "${env:ProgramFiles}\Puppet Labs\Puppet\bin\puppet.bat" --version
 
       - name: Install Ruby and Run Bundler for Acceptance Tests
-        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
+        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
         with:
           ruby-version: ${{ env.RUBY_VERSION }}
           working-directory: ${{ env.ACCEPTANCE_WORKING_DIR }}
