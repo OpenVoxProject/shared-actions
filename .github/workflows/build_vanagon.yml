@@ -158,6 +158,7 @@ jobs:
             git
             libffi-devel
             libyaml-devel
+            openssl-devel
 
       # Legacy Windows build path, can be removed once OpenVox 8.x reaches
       # End of Life.
