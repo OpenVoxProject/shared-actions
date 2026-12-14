@@ -274,7 +274,7 @@ jobs:
         run: ssh-keygen -t rsa -f ~/.ssh/ssh-id-test -N '' -q
 
       - id: vm-cluster
-        uses: jpartlow/nested_vms@7f2caec8ae0a5c01eb8780cdb5891bd96acfab3e # 1.4.0
+        uses: jpartlow/nested_vms@5992199a00d6e1c93f759d71349fb300826e4a67 # 1.5.0
         with:
           os: ${{ steps.set-topology.outputs.os }}
           os-version: ${{ steps.set-topology.outputs.os_version }}
